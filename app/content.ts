@@ -4,7 +4,8 @@ const wix = (id: string, w = 1400) =>
   `https://static.wixstatic.com/media/${id}/v1/fit/w_${w},h_${w},q_85,enc_auto/${id}`;
 
 export const images = {
-  hero: wix("0d96c9_d077b911f8a94706a18c968ba996046e~mv2.png", 1600),
+  // Rechter Bildteil (Thunersee) – links ist im Original Text eingebrannt
+  hero: "https://static.wixstatic.com/media/0d96c9_d077b911f8a94706a18c968ba996046e~mv2.png/v1/crop/x_860,y_0,w_676,h_1024/fill/w_900,h_1200,al_c,q_85,enc_auto/hero.jpg",
   table: wix("0d96c9_908f7e8d8b9648068c6c11d2e716048f~mv2.jpg", 1200),
   portrait: wix("0d96c9_b7846993b0224a9bbbbb26509b8b86db~mv2.png", 1000),
   event: wix("0d96c9_abfd4f8f345d491b9ec39f01945a39b7~mv2.png", 1400),
