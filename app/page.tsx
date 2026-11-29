@@ -250,7 +250,7 @@ export default function Home() {
         {/* ÜBER */}
         <section id="ueber" className="py-20 md:py-28">
           <div className="mx-auto grid max-w-5xl items-center gap-12 px-5 md:px-8 lg:grid-cols-[auto_1fr] lg:gap-20">
-            <div className="relative mx-auto w-full max-w-[260px] sm:max-w-[300px]">
+            <div className="relative mx-auto w-full max-w-[200px] sm:max-w-[230px]">
               <div className="absolute -inset-3 -z-10 rotate-3 rounded-[2rem] bg-sand" />
               <img src={images.portrait} alt="Dr. K. Berger, Gründerin der Academy" className="h-auto w-full rounded-[1.75rem]" loading="lazy" />
             </div>
