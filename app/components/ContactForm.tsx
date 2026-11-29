@@ -84,7 +84,7 @@ export function ContactForm() {
       <div className="flex flex-col gap-4 sm:flex-row sm:items-center">
         <button
           type="submit"
-          className="rounded-full bg-wine px-8 py-4 font-medium text-white transition hover:bg-wine-dark"
+          className="shrink-0 whitespace-nowrap rounded-full bg-wine px-8 py-4 font-medium text-white transition hover:bg-wine-dark"
         >
           Anfrage senden
         </button>
