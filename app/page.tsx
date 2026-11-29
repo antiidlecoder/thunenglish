@@ -1,5 +1,4 @@
 /* eslint-disable @next/next/no-img-element */
-import { ContactForm } from "./components/ContactForm";
 import { Header } from "./components/Header";
 import { Logo, Mountain } from "./components/Logo";
 import { contact, courses, discounts, images, included, pillars, steps, type Course } from "./content";
@@ -173,7 +172,7 @@ export default function Home() {
             <div className="mt-6 grid items-center gap-10 rounded-3xl bg-forest p-8 text-white md:p-12 lg:grid-cols-[1fr_1.4fr]">
               <div>
                 <Eyebrow light>Kostenlos inklusive</Eyebrow>
-                <h3 className="font-serif text-3xl leading-tight md:text-4xl">Mehr als nur Unterricht</h3>
+                <h3 className="font-serif text-3xl leading-tight md:text-4xl">Bei jedem Kurs dabei – ohne Aufpreis</h3>
                 <a href="#kontakt" className="mt-8 inline-block rounded-full bg-white px-7 py-3.5 font-medium text-forest transition hover:bg-cream">
                   Anfrage senden
                 </a>
@@ -250,10 +249,10 @@ export default function Home() {
 
         {/* ÜBER */}
         <section id="ueber" className="py-20 md:py-28">
-          <div className="mx-auto grid max-w-6xl items-center gap-12 px-5 md:px-8 lg:grid-cols-[0.8fr_1fr] lg:gap-20">
-            <div className="relative mx-auto w-full max-w-sm lg:max-w-none">
+          <div className="mx-auto grid max-w-5xl items-center gap-12 px-5 md:px-8 lg:grid-cols-[auto_1fr] lg:gap-20">
+            <div className="relative mx-auto w-full max-w-[260px] sm:max-w-[300px]">
               <div className="absolute -inset-3 -z-10 rotate-3 rounded-[2rem] bg-sand" />
-              <img src={images.portrait} alt="Dr. K. Berger, Gründerin der Academy" className="aspect-[3/4] w-full rounded-[2rem] object-cover" loading="lazy" />
+              <img src={images.portrait} alt="Dr. K. Berger, Gründerin der Academy" className="h-auto w-full rounded-[1.75rem]" loading="lazy" />
             </div>
             <div>
               <Eyebrow>Über die Academy</Eyebrow>
@@ -292,35 +291,41 @@ export default function Home() {
         </section>
 
         {/* KONTAKT */}
-        <section id="kontakt" className="py-20 md:py-28">
-          <div className="mx-auto grid max-w-6xl gap-12 px-5 md:px-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
-            <div>
-              <Eyebrow>Kontakt</Eyebrow>
-              <h2 className="font-serif text-4xl leading-tight md:text-5xl">Beginnen Sie Ihre Reise</h2>
-              <p className="mt-6 leading-relaxed text-ink/70">
-                Senden Sie uns eine unverbindliche Anfrage – wir melden uns persönlich und vereinbaren Ihre kostenlose
-                Probestunde.
-              </p>
-              <div className="mt-10 space-y-5 text-ink/80">
-                <a href={`mailto:${contact.email}`} className="block font-serif text-xl text-wine underline decoration-wine/30 underline-offset-4 hover:decoration-wine">
-                  {contact.email}
-                </a>
-                <p>
-                  {contact.street}
-                  <br />
-                  {contact.city}
-                </p>
-                <p className="text-sm text-stone">Online-Unterricht verfügbar</p>
-              </div>
-            </div>
-            <div className="rounded-3xl bg-white p-6 shadow-[0_1px_2px_rgba(0,0,0,0.04),0_12px_40px_-16px_rgba(38,55,42,0.18)] sm:p-10">
-              <ContactForm />
-            </div>
+        <section id="kontakt" className="py-20 md:py-32">
+          <div className="mx-auto max-w-3xl px-5 text-center md:px-8">
+            <p className="mb-4 text-xs font-medium uppercase tracking-[0.22em] text-wine">Kontakt</p>
+            <h2 className="font-serif text-4xl leading-tight md:text-5xl">Beginnen Sie Ihre Reise</h2>
+            <p className="mx-auto mt-6 max-w-xl leading-relaxed text-ink/70">
+              Schreiben Sie uns eine unverbindliche E-Mail – wir melden uns persönlich und vereinbaren Ihre kostenlose
+              Probestunde.
+            </p>
+            <a
+              href={`mailto:${contact.email}?subject=${encodeURIComponent("Anfrage Englischkurs")}`}
+              className="group mt-12 inline-flex flex-col items-center gap-5 w-full max-w-full rounded-3xl bg-white px-5 py-10 shadow-[0_1px_2px_rgba(0,0,0,0.04),0_20px_60px_-24px_rgba(38,55,42,0.3)] transition hover:-translate-y-0.5 sm:w-auto sm:px-14"
+            >
+              <span className="flex h-14 w-14 items-center justify-center rounded-full bg-wine/10 text-wine">
+                <svg viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="14" rx="2" />
+                  <path d="m3.5 6.5 8.5 6.5 8.5-6.5" strokeLinejoin="round" />
+                </svg>
+              </span>
+              <span className="[overflow-wrap:anywhere] font-serif text-xl text-ink underline decoration-wine/30 decoration-2 underline-offset-8 transition group-hover:text-wine group-hover:decoration-wine sm:text-4xl">
+                {contact.email}
+              </span>
+              <span className="rounded-full bg-wine px-7 py-3.5 font-medium text-white transition group-hover:bg-wine-dark">
+                E-Mail schreiben
+              </span>
+            </a>
+            <p className="mt-10 text-ink/70">
+              {contact.street}, {contact.city}
+              <span className="mx-2 text-ink/30">·</span>
+              Online-Unterricht verfügbar
+            </p>
           </div>
         </section>
       </main>
 
-      <footer className="bg-ink py-14 text-white/70">
+      <footer className="bg-forest py-14 text-white/70">
         <div className="mx-auto flex max-w-6xl flex-col gap-10 px-5 md:flex-row md:items-end md:justify-between md:px-8">
           <div>
             <Logo light />

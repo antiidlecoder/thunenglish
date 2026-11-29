@@ -5,7 +5,7 @@ Next.js-Website (statischer Export) für die English Language Academy in Thun.
 - **Live:** https://antiidlecoder.github.io/thunenglish/
 - **Texte & Preise ändern:** `app/content.ts`
 - **Seitenaufbau:** `app/page.tsx`
-- **Kontaktformular:** `app/components/ContactForm.tsx` (öffnet eine vorausgefüllte E-Mail an info.thunenglish@gmail.com)
+- **Kontakt:** E-Mail-Adresse in `app/content.ts`
 
 Jeder Push auf `main` baut die Seite und veröffentlicht sie über GitHub Actions auf dem Branch `gh-pages`.
 
