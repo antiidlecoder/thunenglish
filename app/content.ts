@@ -4,9 +4,9 @@
 // wird vorangestellt, weil <img> ihn nicht automatisch ergänzt.
 const img = (file: string) => `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/images/${file}`;
 
-// Öffentliche Adresse der Website (ohne abschliessenden Slash).
-// Für eine eigene Domain im Build NEXT_PUBLIC_SITE_URL setzen, z. B. https://englisch-thun.ch
-export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://antiidlecoder.github.io/thunenglish").replace(/\/$/, "");
+// Öffentliche Adresse der Website (ohne abschliessenden Slash), wird in next.config.ts bestimmt.
+// Für eine eigene Domain in Vercel NEXT_PUBLIC_SITE_URL setzen, z. B. https://englisch-thun.ch
+export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000").replace(/\/$/, "");
 
 export const site = {
   name: "English Language Academy by Dr. Berger",
