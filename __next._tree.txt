@@ -1,5 +1,5 @@
 :HL["/thunenglish/_next/static/chunks/1b8at08lt-c9h.css","style"]
 :HC["/",""]
-:HL["/thunenglish/images/hero-thun.avif","image"]
+:HL["/thunenglish/images/hero-thun.avif","image",{"fetchPriority":"high"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"bPGcECYaMbToYCZjjUTba","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"W2qhT3b1ogOCoW7XgcD6Y","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
