@@ -4,6 +4,17 @@
 // wird vorangestellt, weil <img> ihn nicht automatisch ergänzt.
 const img = (file: string) => `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/images/${file}`;
 
+// Öffentliche Adresse der Website (ohne abschliessenden Slash).
+// Für eine eigene Domain im Build NEXT_PUBLIC_SITE_URL setzen, z. B. https://englisch-thun.ch
+export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://antiidlecoder.github.io/thunenglish").replace(/\/$/, "");
+
+export const site = {
+  name: "English Language Academy by Dr. Berger",
+  title: "Englischkurse in Thun bei Dr. Berger | Kostenlose Probestunde",
+  description:
+    "English Language Academy by Dr. Berger, PhD: Englischkurse in Thun und online – Konversationsclub, Allgemeines Englisch und Akademisches Englisch für alle Niveaus. Die erste Lektion ist gratis.",
+};
+
 export const images = {
   hero: img("hero-thun.avif"),
   table: img("table.avif"),

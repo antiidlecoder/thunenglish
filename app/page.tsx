@@ -115,7 +115,7 @@ export default function Home() {
 
             <div className="reveal relative mx-auto w-full max-w-md [animation-delay:150ms] lg:max-w-none">
               <div className="overflow-hidden rounded-[2rem] shadow-[0_30px_80px_-30px_rgba(38,55,42,0.45)]">
-                <img src={images.hero} alt="Schloss Thun mit Altstadt, Aare und Alpenpanorama" className="aspect-[4/5] max-h-[620px] w-full object-cover" />
+                <img src={images.hero} alt="Schloss Thun mit Altstadt, Aare und Alpenpanorama" width={1000} height={1250} fetchPriority="high" className="aspect-[4/5] max-h-[620px] w-full object-cover" />
               </div>
               <div className="absolute -bottom-6 left-6 rounded-2xl bg-forest px-6 py-4 text-white shadow-xl sm:left-auto sm:right-8">
                 <p className="text-xs uppercase tracking-[0.2em] text-white/60">Die erste Lektion</p>
