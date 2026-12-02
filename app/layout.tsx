@@ -35,6 +35,7 @@ export const metadata: Metadata = {
     images: ["images/og.jpg"],
   },
   robots: { index: true, follow: true },
+  verification: { google: "G-_gW9TpiYLh3o2Wf28ULYyGUT0UTEITyz1Z66iSdEA" },
   formatDetection: { telephone: false },
 };
 
