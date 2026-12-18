@@ -63,7 +63,7 @@ function CourseCard({ c, i }: { c: Course; i: number }) {
         </div>
         <div className="flex gap-3">
           <dt className="w-20 shrink-0 text-stone">Niveau</dt>
-          <dd>Gruppen für {c.levels}</dd>
+          <dd>{c.levels}</dd>
         </div>
         <div className="flex gap-3">
           <dt className="w-20 shrink-0 text-stone">Material</dt>

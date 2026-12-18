@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
-import { contact, courses, site, siteUrl } from "./content";
+import { contact, courses, seoKeywords, site, siteUrl } from "./content";
 
 export const metadata: Metadata = {
   metadataBase: new URL(`${siteUrl}/`),
@@ -8,16 +8,7 @@ export const metadata: Metadata = {
   description: site.description,
   applicationName: site.name,
   authors: [{ name: "Dr. K. Berger" }],
-  keywords: [
-    "Englischkurs Thun",
-    "Englisch lernen Thun",
-    "Englischunterricht Thun",
-    "Englisch Konversation",
-    "Einzelunterricht Englisch",
-    "Akademisches Englisch",
-    "Englisch online",
-    "Sprachschule Thun",
-  ],
+  keywords: seoKeywords,
   alternates: { canonical: "./" },
   openGraph: {
     type: "website",
@@ -61,7 +52,8 @@ const jsonLd = {
     addressLocality: rest.join(" "),
     addressCountry: "CH",
   },
-  areaServed: ["Thun", "Berner Oberland", "Online"],
+  areaServed: ["Thun", "Berner Oberland", "Bern", "Kanton Bern", "Schweiz", "Online"],
+  keywords: seoKeywords.join(", "),
   founder: { "@type": "Person", name: "Dr. K. Berger", honorificSuffix: "PhD" },
   availableLanguage: ["de", "en"],
   hasOfferCatalog: {

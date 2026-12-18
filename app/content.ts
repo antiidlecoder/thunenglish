@@ -15,6 +15,31 @@ export const site = {
     "English Language Academy by Dr. Berger, PhD: Englischkurse in Thun und online – Konversationsclub, Allgemeines Englisch und Akademisches Englisch für alle Niveaus. Die erste Lektion ist gratis.",
 };
 
+// Suchbegriffe für Google & Co. (Deutsch, so wie in Thun gesucht wird)
+export const seoKeywords = [
+  "Englisch lernen Thun",
+  "Englischkurs Thun",
+  "Englischunterricht Thun",
+  "Englischkurse Bern",
+  "Englisch lernen Bern",
+  "Englisch Privatunterricht Thun",
+  "Englisch Einzelunterricht",
+  "Englisch Gruppenkurse",
+  "Englisch Konversationskurs",
+  "Englisch sprechen lernen",
+  "Englisch Grammatik Kurs",
+  "Englisch Intensivkurs",
+  "Englisch für Erwachsene",
+  "Englischunterricht in kleinen Gruppen",
+  "Englisch Konversation Thun",
+  "Englisch Sprachkurs Thun",
+  "Englischkurse im Kanton Bern",
+  "Englischkurse vor Ort",
+  "Englischkurse online",
+  "Englischunterricht online Schweiz",
+  "Akademisches Englisch",
+];
+
 export const images = {
   hero: img("hero-thun.avif"),
   table: img("table.avif"),
@@ -67,7 +92,7 @@ export const courses: Course[] = [
     text: "Erweitern Sie Ihren Wortschatz, bringen Sie Ihre eigenen Gedanken und Meinungen zum Ausdruck und gewinnen Sie durch anregende Gespräche mehr Sicherheit und Sprachgefühl.",
     unit: "pro Stunde",
     prices: { group: { online: 15, onsite: 25 }, single: { online: 20, onsite: 45 } },
-    singleLabel: "Konversationstraining",
+    singleLabel: "Konversationstraining (Einzel)",
     duration: "3 Monate, 1 Termin pro Woche",
     levels: "A2 bis C1",
   },
