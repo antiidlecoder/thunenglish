@@ -10,9 +10,9 @@ export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:30
 
 export const site = {
   name: "English Language Academy by Dr. Berger",
-  title: "Englischkurse in Thun bei Dr. Berger | Kostenlose Probestunde",
+  title: "Englischkurse in Thun bei Dr. Berger | Einzel- & Gruppenunterricht",
   description:
-    "English Language Academy by Dr. Berger, PhD: Englischkurse in Thun und online – Konversationsclub, Allgemeines Englisch und Akademisches Englisch für alle Niveaus. Die erste Lektion ist gratis.",
+    "English Language Academy by Dr. Berger, PhD: Englischkurse in Thun und online – Konversationsclub, Allgemeines Englisch und Akademisches Englisch für alle Niveaus. Einzel- und Gruppenunterricht vor Ort oder online.",
 };
 
 // Suchbegriffe für Google & Co. (Deutsch, so wie in Thun gesucht wird)
@@ -117,7 +117,6 @@ export const courses: Course[] = [
 ];
 
 export const included = [
-  "Erste Probestunde (60 Minuten)",
   "Unterrichtsmaterialien für alle Kurse (digital)",
   "Persönliches Willkommensgeschenk",
   "Beratung zu Sprachprogrammen und Sprachschulen im Ausland",

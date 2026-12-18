@@ -97,7 +97,7 @@ export default function Home() {
               </p>
               <div className="mt-9 flex flex-col gap-3 sm:flex-row">
                 <a href="#kontakt" className="rounded-full bg-wine px-7 py-4 text-center font-medium text-white transition hover:bg-wine-dark">
-                  Gratis Probestunde buchen
+                  Kontakt aufnehmen
                 </a>
                 <a href="#kurse" className="rounded-full border border-ink/15 px-7 py-4 text-center font-medium transition hover:border-ink/40">
                   Kurse & Preise
@@ -116,10 +116,6 @@ export default function Home() {
             <div className="reveal relative mx-auto w-full max-w-md [animation-delay:150ms] lg:max-w-none">
               <div className="overflow-hidden rounded-[2rem] shadow-[0_30px_80px_-30px_rgba(38,55,42,0.45)]">
                 <img src={images.hero} alt="Schloss Thun mit Altstadt, Aare und Alpenpanorama" width={1000} height={1250} fetchPriority="high" className="aspect-[4/5] max-h-[620px] w-full object-cover" />
-              </div>
-              <div className="absolute -bottom-6 left-6 rounded-2xl bg-forest px-6 py-4 text-white shadow-xl sm:left-auto sm:right-8">
-                <p className="text-xs uppercase tracking-[0.2em] text-white/60">Die erste Lektion</p>
-                <p className="font-serif text-2xl">ist gratis</p>
               </div>
             </div>
           </div>
@@ -296,8 +292,8 @@ export default function Home() {
             <p className="mb-4 text-xs font-medium uppercase tracking-[0.22em] text-wine">Kontakt</p>
             <h2 className="font-serif text-4xl leading-tight md:text-5xl">Beginnen Sie Ihre Reise</h2>
             <p className="mx-auto mt-6 max-w-xl leading-relaxed text-ink/70">
-              Schreiben Sie uns eine unverbindliche E-Mail – wir melden uns persönlich und vereinbaren Ihre kostenlose
-              Probestunde.
+              Schreiben Sie uns eine unverbindliche E-Mail – wir melden uns persönlich bei Ihnen und
+              besprechen gemeinsam Ihre Ziele.
             </p>
             <a
               href={`mailto:${contact.email}?subject=${encodeURIComponent("Anfrage Englischkurs")}`}

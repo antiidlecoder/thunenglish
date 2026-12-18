@@ -36,7 +36,7 @@ export function Header() {
             href="#kontakt"
             className="rounded-full bg-wine px-5 py-2.5 text-sm font-medium text-white transition hover:bg-wine-dark"
           >
-            Gratis Probestunde
+            Kontakt
           </a>
         </nav>
 
@@ -70,7 +70,7 @@ export function Header() {
             onClick={() => setOpen(false)}
             className="mt-6 block rounded-full bg-wine px-6 py-4 text-center font-medium text-white"
           >
-            Gratis Probestunde buchen
+            Kontakt aufnehmen
           </a>
         </nav>
       )}
